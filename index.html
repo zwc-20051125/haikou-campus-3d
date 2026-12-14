@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海口经济学院 · 校园空间档案</title>
+<meta name="description" content="海口经济学院校园空间可视化档案：总平面立体沙盘、食堂一层三维模型、六张可旋转全景、东苑食堂平面与南洋小街调研数据。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23171A1F'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23F1EFE9'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --paper:#F1EFE9;
+    --paper-2:#E8E5DC;
+    --card:#FBFAF7;
+    --ink:#171A1F;
+    --ink-2:#3D434C;
+    --muted:#797E86;
+    --line:#D7D2C5;
+    --line-soft:#E4E0D6;
+    --blue:#1E3E9B;
+    --ember:#B4451C;
+    --teal:#0F7D6E;
+    --maxw:1140px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:15px;line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 40px}
+
+  /* ---------- hero ---------- */
+  header{padding:76px 0 0}
+  .eyebrow{
+    font-size:11px;letter-spacing:.26em;text-transform:uppercase;
+    color:var(--muted);font-weight:600;margin:0 0 26px
+  }
+  h1{
+    font-size:clamp(34px,5vw,54px);line-height:1.14;margin:0;
+    font-weight:800;letter-spacing:-.01em
+  }
+  h1 em{font-style:normal;color:var(--blue)}
+  .lead{
+    margin:26px 0 0;max-width:640px;color:var(--ink-2);font-size:15.5px;line-height:1.85
+  }
+  .hero-bottom{
+    display:flex;flex-wrap:wrap;gap:0 56px;align-items:flex-start;
+    justify-content:space-between;margin-top:46px;padding-top:22px;
+    border-top:1px solid var(--line);
+  }
+  .facts{display:flex;flex-wrap:wrap;gap:14px 46px;margin:0}
+  .fact{min-width:88px}
+  .fact dt{font-size:11px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;margin:0}
+  .fact dd{margin:4px 0 0;font-size:20px;font-weight:700;letter-spacing:.01em;font-variant-numeric:tabular-nums}
+  .fact dd small{font-size:12px;font-weight:500;color:var(--muted);margin-left:3px}
+  nav.jump{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+  nav.jump a{
+    font-size:12.5px;letter-spacing:.04em;padding:7px 14px;border:1px solid var(--line);
+    border-radius:999px;color:var(--ink-2);background:transparent;transition:.18s;
+  }
+  nav.jump a:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+
+  /* ---------- section ---------- */
+  section{padding:74px 0 0}
+  .sec-head{display:flex;align-items:baseline;gap:16px;border-bottom:1px solid var(--ink);padding-bottom:12px}
+  .sec-head .num{
+    font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--blue);
+    font-variant-numeric:tabular-nums
+  }
+  .sec-head h2{font-size:19px;margin:0;font-weight:800;letter-spacing:.01em}
+  .sec-head .count{margin-left:auto;font-size:12px;color:var(--muted);letter-spacing:.08em}
+  .sec-note{margin:16px 0 0;color:var(--muted);font-size:13px;max-width:640px}
+
+  /* ---------- featured cards ---------- */
+  .feature{
+    display:grid;grid-template-columns:1fr 1fr;gap:0;
+    border:1px solid var(--line-soft);background:var(--card);
+    margin-top:22px;transition:.2s;overflow:hidden
+  }
+  .feature:first-of-type{margin-top:26px}
+  .feature:hover{border-color:var(--ink);transform:translateY(-1px)}
+  .feature:nth-child(even) .thumb{order:2}
+  .thumb{position:relative;background:var(--paper-2);min-height:260px;overflow:hidden}
+  .thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:.4s}
+  .feature:hover .thumb img{transform:scale(1.015)}
+  .fbody{padding:34px 36px;display:flex;flex-direction:column;justify-content:center}
+  .ftag{
+    display:inline-flex;align-items:center;gap:6px;font-size:11px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--teal);font-weight:700;margin-bottom:14px
+  }
+  .ftag::before{content:"";width:5px;height:5px;border-radius:50%;background:currentColor}
+  .feature h3{margin:0;font-size:22px;font-weight:800;line-height:1.35;letter-spacing:-.005em}
+  .feature p{margin:12px 0 0;color:var(--ink-2);font-size:13.5px;line-height:1.8}
+  .fmeta{
+    margin-top:20px;padding-top:16px;border-top:1px solid var(--line-soft);
+    display:flex;gap:22px;flex-wrap:wrap;font-size:12px;color:var(--muted);letter-spacing:.04em
+  }
+  .fmeta b{color:var(--ink);font-weight:600}
+  .go{margin-top:20px;font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--blue);display:inline-flex;gap:8px;align-items:center}
+  .go .arw{transition:.2s}
+  .feature:hover .go .arw{transform:translateX(4px)}
+
+  /* ---------- rows ---------- */
+  .rows{margin:0;padding:0;list-style:none;border-top:1px solid var(--line-soft)}
+  .rows li{border-bottom:1px solid var(--line-soft)}
+  .row{
+    display:grid;grid-template-columns:58px 1fr 132px;gap:18px;align-items:center;
+    padding:17px 6px;transition:.16s
+  }
+  .row:hover{background:var(--card);padding-left:14px;padding-right:14px}
+  .row .no{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;letter-spacing:.06em}
+  .row .t{font-size:15px;font-weight:600}
+  .row .t span{display:block;font-size:12.5px;font-weight:400;color:var(--muted);margin-top:2px;letter-spacing:.01em}
+  .badge{
+    justify-self:end;font-size:11px;letter-spacing:.08em;padding:4px 10px;border-radius:3px;
+    border:1px solid var(--line);color:var(--muted);white-space:nowrap
+  }
+  .badge.live{color:var(--teal);border-color:#BBD9D2;background:#EFF7F5}
+  .badge.todo{color:var(--ember);border-color:#E8C9B8;background:#FDF3EC}
+  .badge.ext{color:var(--blue);border-color:#C3CDE6;background:#F1F4FB}
+
+  /* ---------- pano strip ---------- */
+  .panos{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:20px}
+  .panos a{
+    border:1px solid var(--line-soft);background:var(--card);padding:14px 12px;border-radius:4px;
+    transition:.18s;min-height:78px;display:flex;flex-direction:column;justify-content:space-between
+  }
+  .panos a:hover{border-color:var(--ink);background:#fff}
+  .panos .n{font-size:10.5px;letter-spacing:.16em;color:var(--muted)}
+  .panos .nm{font-size:13px;font-weight:700;margin-top:8px;line-height:1.3}
+
+  /* ---------- footer ---------- */
+  footer{margin-top:88px;border-top:1px solid var(--ink);padding:26px 0 64px}
+  .fnote{display:flex;flex-wrap:wrap;gap:10px 48px;justify-content:space-between;font-size:12.5px;color:var(--muted);line-height:1.9}
+  .fnote b{color:var(--ink-2);font-weight:600}
+  .sig{margin-top:22px;font-size:12px;color:var(--muted);letter-spacing:.06em}
+
+  @media (max-width:880px){
+    .wrap{padding:0 22px}
+    header{padding-top:48px}
+    .hero-bottom{gap:22px}
+    .feature{grid-template-columns:1fr}
+    .feature:nth-child(even) .thumb{order:0}
+    .thumb{min-height:200px}
+    .fbody{padding:26px 22px}
+    .panos{grid-template-columns:repeat(3,1fr)}
+    .row{grid-template-columns:38px 1fr;row-gap:8px}
+    .badge{justify-self:start;grid-column:2}
+    section{padding-top:56px}
+  }
+  @media (max-width:520px){
+    .panos{grid-template-columns:repeat(2,1fr)}
+    .fact dd{font-size:17px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <p class="eyebrow">Haikou University of Economics&nbsp;&nbsp;/&nbsp;&nbsp;Spatial Archive</p>
+    <h1>校园空间档案<br><em>可以转、可以量、可以讲</em></h1>
+    <p class="lead">
+      把海口经济学院的校园拆成四类可独立打开的档案：一张能抬起来看的总平面、几处单体空间的三维模型、
+      六张能原地旋转的全景照片，以及东苑食堂与南洋小街的实测平面和调研数据。
+      所有页面都是纯静态文件，不依赖服务器，拷到任何一台电脑或 U 盘上都能直接看。
+    </p>
+
+    <div class="hero-bottom">
+      <dl class="facts">
+        <div class="fact"><dt>在线可看</dt><dd>3<small>页</small></dd></div>
+        <div class="fact"><dt>待补齐</dt><dd>12<small>项</small></dd></div>
+        <div class="fact"><dt>档案体量</dt><dd>26<small>MB</small></dd></div>
+        <div class="fact"><dt>更新</dt><dd>2026.12<small></small></dd></div>
+      </dl>
+      <nav class="jump">
+        <a href="#s1">立体与三维</a>
+        <a href="#s2">全景</a>
+        <a href="#s3">平面与图纸</a>
+        <a href="#s4">数据与调研</a>
+        <a href="#s5">参考</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- 01 -->
+<section id="s1">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="num">01</span>
+      <h2>立体与三维</h2>
+      <span class="count">04 / 已上 02</span>
+    </div>
+    <p class="sec-note">总平面按 0—480m 比例建起，功能分区、建筑体块与场地关系一眼可读；单体则下沉到房间与家具级。</p>
+
+    <a class="feature" href="pages/campus-sandbox/hue_campus_sandbox.html">
+      <div class="thumb"><img src="assets/thumbs/sandbox.jpg" alt="海口经济学院总平面立体沙盘" loading="lazy"></div>
+      <div class="fbody">
+        <span class="ftag">在线 · 3D</span>
+        <h3>总平面 · 立体沙盘</h3>
+        <p>校区的整体体块模型，带生长动画、昼夜切换与功能分层。建筑标注、正投视角、滚轮缩放都已接好，可直接当作汇报时的第一张图。</p>
+        <div class="fmeta"><span><b>0—480m</b> 比例</span><span><b>功能分层</b> 教学 / 宿舍 / 食堂 / 实训</span></div>
+        <span class="go">打开沙盘 <span class="arw">→</span></span>
+      </div>
+    </a>
+
+    <a class="feature" href="pages/canteen-1f/canteen-1f.html">
+      <div class="thumb"><img src="assets/thumbs/canteen.jpg" alt="食堂一层空间三维模型" loading="lazy"></div>
+      <div class="fbody">
+        <span class="ftag">在线 · 3D</span>
+        <h3>食堂一层 · 空间三维模型</h3>
+        <p>依据 02-1F 平面布置图还原：北侧制冷备餐带、中部就餐大厅、东/南 L 形档口区。桌椅、档口、座区分区与房间面积均取自原图换算。</p>
+        <div class="fmeta"><span><b>430</b> 座位</span><span><b>108</b> 桌面</span><span><b>2580 m²</b> 主厅</span></div>
+        <span class="go">打开模型 <span class="arw">→</span></span>
+      </div>
+    </a>
+
+    <ul class="rows">
+      <li><a class="row" href="https://www.workbuddy.cn/space/d/pRqzDHyjl2YC88h2HvReX1" target="_blank" rel="noopener">
+        <span class="no">03</span>
+        <span class="t">东苑食堂 · 三维模型（可旋转查看）<span>资料库页面 · 原链接</span></span>
+        <span class="badge todo">待补齐</span></a></li>
+      <li><a class="row" href="https://www.workbuddy.cn/space/d/oa1eFfQqBsnCoy6EYBKnK0" target="_blank" rel="noopener">
+        <span class="no">04</span>
+        <span class="t">南洋小街 · 三维模型<span>资料库页面 · 原链接</span></span>
+        <span class="badge todo">待补齐</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 02 -->
+<section id="s2">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="num">02</span>
+      <h2>全景</h2>
+      <span class="count">01 组 / 06 张</span>
+    </div>
+    <p class="sec-note">每张都是独立文件，图片直接内嵌在文件里，不连网、不需服务器。按住拖动即可 360° 旋转。</p>
+
+    <a class="feature" href="pages/panorama/index.html">
+      <div class="thumb"><img src="assets/thumbs/pano.jpg" alt="六张可旋转全景照片" loading="lazy"></div>
+      <div class="fbody">
+        <span class="ftag">在线 · 360°</span>
+        <h3>六张可以转的全景照片</h3>
+        <p>校区中轴、南苑、西苑、东苑、东大门、运动场夜景。同一个机位逻辑拍下来的一组，适合做序列展示或放进汇报的转场页。</p>
+        <div class="fmeta"><span><b>6</b> 个机位</span><span><b>离线</b> 无需联网</span><span><b>双击</b> 独立打开</span></div>
+        <span class="go">进入全景册 <span class="arw">→</span></span>
+      </div>
+    </a>
+
+    <div class="panos">
+      <a href="pages/panorama/01%20%E5%85%A8%E6%99%AF%E9%B8%9F%E7%9E%B0.html"><span class="n">01 / 06</span><span class="nm">全景鸟瞰</span></a>
+      <a href="pages/panorama/02%20%E5%8D%97%E8%8B%91.html"><span class="n">02 / 06</span><span class="nm">南苑</span></a>
+      <a href="pages/panorama/03%20%E8%A5%BF%E8%8B%91.html"><span class="n">03 / 06</span><span class="nm">西苑</span></a>
+      <a href="pages/panorama/04%20%E4%B8%9C%E8%8B%91.html"><span class="n">04 / 06</span><span class="nm">东苑</span></a>
+      <a href="pages/panorama/05%20%E4%B8%9C%E5%A4%A7%E9%97%A8.html"><span class="n">05 / 06</span><span class="nm">东大门</span></a>
+      <a href="pages/panorama/06%20%E8%BF%90%E5%8A%A8%E5%9C%BA%E5%A4%9C%E6%99%AF.html"><span class="n">06 / 06</span><span class="nm">运动场夜景</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 03 -->
+<section id="s3">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="num">03</span>
+      <h2>平面与图纸</h2>
+      <span class="count">03 项 / 待补齐</span>
+    </div>
+    <p class="sec-note">东苑食堂一层从原始平面到实测校正的三个版本，是三维模型的底稿。</p>
+
+    <ul class="rows">
+      <li><a class="row" href="https://www.workbuddy.cn/space/d/g7KOng9pDLiZOA0LevlWAM" target="_blank" rel="noopener">
+        <span class="no">05</span>
+        <span class="t">东苑食堂 1F · 平面布置（实采校正）<span>按现场复核后的尺寸重排</span></span>
+        <span class="badge todo">待补齐</span></a></li>
+      <li><a class="row" href="https://www.workbuddy.cn/space/d/65XVX9ANTXgF4gaeDPbNU6" target="_blank" rel="noopener">
+        <span class="no">06</span>
+        <span class="t">东苑食堂 · 1F<span>原始平面版本</span></span>
+        <span class="badge todo">待补齐</span></a></li>
+      <li><a class="row" href="https://www.workbuddy.cn/space/d/lCKXyC8ns9vqw2LhTB8Sfe" target="_blank" rel="noopener">
+        <span class="no">07</span>
+        <span class="t">dongyuan-1f<span>多页面工程 · dongyuan-1f 入口</span></span>
+        <span class="badge todo">待补齐</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 04 -->
+<section id="s4">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="num">04</span>
+      <h2>数据与调研</h2>
+      <span class="count">06 项 / 待补齐</span>
+    </div>
+    <p class="sec-note">南洋小街的现场调研数据表，以及几个还在整理中的工程入口页。</p>
+
+    <ul class="rows">
+      <li><a class="row" href="https://www.workbuddy.cn/space/d/Cp7VLMvvblzPgBe2vDn46Y" target="_blank" rel="noopener">
+        <span class="no">08</span>
+        <span class="t">南洋小街 · 调研数据表<span>商户 / 业态 / 人流量现场记录</span></span>
+        <span class="badge todo">待补齐</span></a></li>
+      <li><a class="row" href="https://www.workbuddy.cn/space/d/4veI8pE0jx71MxZ9HuiLM0" target="_blank" rel="noopener">
+        <span class="no">09</span>
+        <span class="t">m4-racer<span>测试工程 · 车辆场景</span></span>
+        <span class="badge todo">待补齐</span></a></li>
+      <li><a class="row" href="https://www.workbuddy.cn/space/d/hhLhXHEaOdMr5hQWzIi3nM" target="_blank" rel="noopener">
+        <span class="no">10</span>
+        <span class="t">多页面工程入口 · index<span>资料库 · 未命名工程 · hhLhXHEa</span></span>
+        <span class="badge todo">待补齐</span></a></li>
+      <li><a class="row" href="https://www.workbuddy.cn/space/d/dhli5gVghucUeEqjtcNyVq" target="_blank" rel="noopener">
+        <span class="no">11</span>
+        <span class="t">多页面工程入口 · index<span>资料库 · 未命名工程 · hhLhXHEa</span></span>
+        <span class="badge todo">待补齐</span></a></li>
+      <li><a class="row" href="https://www.workbuddy.cn/space/d/BZhiwtgOnbLDi69tTkcCj5" target="_blank" rel="noopener">
+        <span class="no">12</span>
+        <span class="t">多页面工程入口 · index<span>资料库 · 未命名工程 · dhli5gVg</span></span>
+        <span class="badge todo">待补齐</span></a></li>
+      <li><a class="row" href="https://www.workbuddy.cn/space/d/UigWx7yYcLUdQFbsCD58JG" target="_blank" rel="noopener">
+        <span class="no">13</span>
+        <span class="t">多页面工程入口 · index<span>资料库 · 未命名工程 · dhli5gVg</span></span>
+        <span class="badge todo">待补齐</span></a></li>
+      <li><a class="row" href="https://www.workbuddy.cn/space/d/joujampjkmdMGTdb4KdkWL" target="_blank" rel="noopener">
+        <span class="no">14</span>
+        <span class="t">多页面工程入口 · index<span>资料库 · 未命名工程 · BZhiwtgO</span></span>
+        <span class="badge todo">待补齐</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 05 -->
+<section id="s5">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="num">05</span>
+      <h2>参考与技术来源</h2>
+      <span class="count">01 项</span>
+    </div>
+    <ul class="rows">
+      <li><a class="row" href="https://github.com/wcqqq1214/gxu-campus-3d" target="_blank" rel="noopener">
+        <span class="no">—</span>
+        <span class="t">gxu-campus-3d<span>校园三维的开源实现参考 · Vite + React + Blender 管线</span></span>
+        <span class="badge ext">外部仓库</span></a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fnote">
+      <span><b>说明</b>　「在线可看」的三组文件已完整收录进本仓库，离线也能打开；标「待补齐」的条目仍指向原分享链接。</span>
+      <span><b>口径</b>　体块与面积为图纸换算示意，非测绘数据，不用于工程报建。</span>
+    </div>
+    <p class="sig">海口经济学院 · 校园空间档案　/　整理 曾文超　/　2026.12</p>
+  </div>
+</footer>
+
+</body>
+</html>
